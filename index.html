@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Box Machine Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculator-container glass-panel">
+    
+    <header class="calc-header">
+      <h1>Box Folding Machine Configurator</h1>
+      <p>Configure every specific component of your two-fold welt fitting box machine.</p>
+    </header>
+
+    <div class="main-content">
+      <form id="calculatorForm">
+
+        <!-- Machine Model Section -->
+        <section class="config-section glass-card" style="border-top: 3px solid var(--primary-color);">
+          <h2>Base Machine Model</h2>
+          <p class="section-desc">Select the structural foundation of the machine.</p>
+          
+          <div class="input-group">
+            <label for="baseModel">Machine Type</label>
+            <select id="baseModel" name="baseModel">
+              <option value="general">General Two-Fold Welt Fitting Box ($10,000)</option>
+              <option value="crashlock">Crash-Lock Bottom Box ($13,000)</option>
+              <option value="fourcorner">Four-Corner / Six-Corner Box ($18,500)</option>
+            </select>
+          </div>
+        </section>
+        
+        <!-- Paper Feeding Section -->
+        <section class="config-section glass-card">
+          <h2>1. Paper Feeding Section</h2>
+          <p class="section-desc">Coordinates left/right baffle, embossed guide wheel, and continuous feeding.</p>
+          
+          <div class="input-group">
+            <label for="feedingStrips">Paper Feeding Strips (30mm wide)</label>
+            <select id="feedingStrips" name="feedingStrips">
+              <option value="5">5 Strips System - Included</option>
+              <option value="7">7 Strips System - +$700</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="metalPlateAdjustment">14mm Metal Plate Lateral Adjustment</label>
+            <select id="metalPlateAdjustment" name="metalPlateAdjustment">
+              <option value="manual">Manual Adjustment - Included</option>
+              <option value="motorized">Motorized Adjustment - +$500</option>
+            </select>
+          </div>
+          
+          <div class="input-group">
+            <label for="paperKnives">Paper Knives for Asymmetric Length (Max 3)</label>
+            <input type="number" id="paperKnives" name="paperKnives" min="1" max="3" value="3">
+            <small class="helper-text">Base includes 1. +$200 for each additional knife.</small>
+          </div>
+          
+          <div class="checkbox-group">
+            <input type="checkbox" id="variableFeedSpeed" name="variableFeedSpeed" value="800">
+            <label for="variableFeedSpeed">Servo Variable Speed for Feed Distance (+$800)</label>
+          </div>
+        </section>
+
+        <!-- Bottom Sticking / Gluing Part -->
+        <section class="config-section glass-card">
+          <h2>2. Bottom Sticking (Gluing) Part</h2>
+          <p class="section-desc">Adhesive application systems for strong bonds.</p>
+
+          <div class="input-group">
+            <label for="gluingSystem">Gluing System Type</label>
+            <select id="gluingSystem" name="gluingSystem">
+              <option value="cold">Cold Glue Wheel System - Included</option>
+              <option value="hotmelt">Electronic Hot Melt System (Guns) - +$2,000</option>
+            </select>
+          </div>
+        </section>
+
+        <!-- Folding Part -->
+        <section class="config-section glass-card">
+          <h2>3. Folding Part</h2>
+          <p class="section-desc">50mm bottom and abduction belts for 180° combinations.</p>
+
+          <div class="checkbox-group">
+            <input type="checkbox" id="steplessVariableDevice" name="steplessVariableDevice" value="1200" checked>
+            <label for="steplessVariableDevice">Step-less Variable Speed Device (Deviation Correction) (+$1,200)</label>
+          </div>
+        </section>
+
+        <!-- Pressing Part -->
+        <section class="config-section glass-card">
+          <h2>4. Pressing Part</h2>
+          <p class="section-desc">Continuous automatic box collecting and length adjustment.</p>
+
+          <div class="input-group">
+            <label for="driveLength">Upper and Lower Drive Length</label>
+            <select id="driveLength" name="driveLength">
+              <option value="standard">Standard Length - Included</option>
+              <option value="extended">Extended Length Pressing - +$1,000</option>
+            </select>
+          </div>
+
+          <div class="checkbox-group">
+            <input type="checkbox" id="kickPlateDevice" name="kickPlateDevice" value="450" checked>
+            <label for="kickPlateDevice">Equipped Kick Plate Device (+$450)</label>
+          </div>
+
+          <div class="checkbox-group">
+            <input type="checkbox" id="paperAdjustmentSystem" name="paperAdjustmentSystem" value="600" checked>
+            <label for="paperAdjustmentSystem">Paper Adjustment System for perfect box shape (+$600)</label>
+          </div>
+        </section>
+
+        <!-- Conveying & Electrical Dept -->
+        <section class="config-section glass-card">
+          <h2>5. Conveying & Electrical Dept</h2>
+          <p class="section-desc">Balanced pressure delivery and custom electronics loadout.</p>
+
+          <div class="input-group">
+            <label for="electricOrigin">Electrical Appliance Configuration</label>
+            <select id="electricOrigin" name="electricOrigin">
+              <option value="domestic">Domestic Standard Brands - Included</option>
+              <option value="imported">Imported Premium Brands (e.g., Siemens, Schneider) - +$3,000</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="machineInterface">Machine Interface Configuration</label>
+            <select id="machineInterface" name="machineInterface">
+              <option value="standard">Standard Push-Button Interface - Included</option>
+              <option value="touchscreen">Advanced Touchscreen HMI - +$2,500</option>
+              <option value="custom">Custom Integrated Automation - +$5,000</option>
+            </select>
+          </div>
+        </section>
+
+      </form>
+
+      <!-- Cost Summary Panel -->
+      <aside class="summary-panel glass-card highlight-card">
+        <h3>Estimated Cost</h3>
+        <div class="cost-breakdown">
+          <div class="cost-row">
+            <span>Base Model:</span>
+            <span id="baseCost">$10,000</span>
+          </div>
+          <div class="cost-row">
+            <span>Config Add-ons:</span>
+            <span id="addonsCost">$0</span>
+          </div>
+          <div class="cost-row total-row">
+            <span>Total:</span>
+            <span id="totalCost">$10,000</span>
+          </div>
+        </div>
+        <button type="button" class="btn-primary" onclick="window.print()">Download Quote</button>
+      </aside>
+    </div>
+    
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
