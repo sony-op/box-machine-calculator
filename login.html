@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#d4af37">
+  
+  <title>Login - Premium Box Machine Configurator</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+  <div class="login-container glass-panel">
+    <header class="calc-header">
+      <h1>Welcome Back</h1>
+      <p>System Verification Portal</p>
+    </header>
+
+    <div class="login-form-wrapper">
+      <form id="loginForm">
+        
+        <div class="input-group" id="contactGroup">
+          <label for="contactInput">Email Address</label>
+          <input type="email" id="contactInput" placeholder="Enter your email" required autocomplete="email">
+        </div>
+
+        <div class="input-group hidden" id="loginOtpGroup">
+          <label for="loginOtpCode">Verification Code (OTP)</label>
+          <input type="text" id="loginOtpCode" placeholder="Enter 6-digit OTP" maxlength="6" autocomplete="one-time-code">
+          <small class="helper-text text-success" id="loginMessage"></small>
+        </div>
+
+        <button type="button" class="btn-primary" id="requestOtpBtn">Continue with Email</button>
+        <button type="button" class="btn-primary hidden" id="verifyLoginBtn">Verify & Login</button>
+        
+      </form>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
